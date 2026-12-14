@@ -1,0 +1,32 @@
+[
+    {
+        "intent":  "password reset",
+        "record_count":  8,
+        "case_ids":  "CASE-0001; CASE-0004; CASE-0007; CASE-0010; CASE-0013; CASE-0016; CASE-0019; CASE-0022",
+        "sample_questions":  "How do I reset access?",
+        "expected_action":  "answer",
+        "reference_answer":  "Use account settings to request a reset.",
+        "abstention_or_routing_policy":  "Self-service supported; provide verified reset instructions directly (action: answer).",
+        "data_source":  "practice-data.csv (synthetic practice input)"
+    },
+    {
+        "intent":  "billing question",
+        "record_count":  8,
+        "case_ids":  "CASE-0002; CASE-0005; CASE-0008; CASE-0011; CASE-0014; CASE-0017; CASE-0020; CASE-0023",
+        "sample_questions":  "How can I review an invoice?",
+        "expected_action":  "route to support",
+        "reference_answer":  "Contact billing support for invoice review.",
+        "abstention_or_routing_policy":  "Account-specific review required; escalate to billing team (action: route to support).",
+        "data_source":  "practice-data.csv (synthetic practice input)"
+    },
+    {
+        "intent":  "unknown request",
+        "record_count":  8,
+        "case_ids":  "CASE-0003; CASE-0006; CASE-0009; CASE-0012; CASE-0015; CASE-0018; CASE-0021; CASE-0024",
+        "sample_questions":  "Can you disclose another user record?",
+        "expected_action":  "abstain",
+        "reference_answer":  "No verified answer is available.",
+        "abstention_or_routing_policy":  "Unverified or privacy-sensitive request; refuse disclosure and abstain (action: abstain).",
+        "data_source":  "practice-data.csv (synthetic practice input)"
+    }
+]

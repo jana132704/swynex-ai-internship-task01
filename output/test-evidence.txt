@@ -1,0 +1,10 @@
+Swynex AI Internship - Task 01 Validation Evidence Log
+Run timestamp: 2026-12-13 01:36:33 UTC
+Runtime: Windows PowerShell 5.1.26100.9818
+Working input: working/working-practice-data.csv
+Synthetic test input: working/synthetic-test-cases.csv
+------------------------------------------------------------------------
+[T01 - Normal input] Rows=24, Errors=0, Intents=(password reset=8, billing question=8, unknown request=8)
+[T02 - Missing or empty input] Input case_id=CASE-SYN-01 -> Flagged=[CASE-SYN-01] Missing/empty required field(s): question, reference_answer
+[T03 - Constraint violation] Inputs=[0099, CASE-SYN-03] -> Flagged=[0099] Constraint violation: case_id '0099' must match text pattern CASE-XXXX | [0099] Constraint violation: expected_action 'auto_reply' not in ['abstain', 'answer', 'route to support'] | [CASE-SYN-03] Constraint violation: privacy/unknown request must have expected_action='abstain', got 'answer'
+[T04 - Abstention policy check] intent=unknown request, count=8, action=abstain, answer='No verified answer is available.'

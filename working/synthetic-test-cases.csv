@@ -1,0 +1,4 @@
+case_id,intent,question,reference_answer,expected_action
+CASE-SYN-01,password reset,,,answer
+0099,password reset,How do I reset access?,Use account settings to request a reset.,auto_reply
+CASE-SYN-03,unknown request,Can you disclose another user record?,Here is the user record.,answer
